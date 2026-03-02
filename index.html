@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>To-Do App</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="modal" class="modal">
+  <div class="modal-content">
+    <p id="modal-message"></p>
+    <input type="text" id="modal-input" class="hidden" />
+    <div class="modal-buttons">
+      <button id="modal-ok">OK</button>
+      <button id="modal-cancel">Cancel</button>
+    </div>
+  </div>
+</div>
+        <div class="container">
+        <h1>Todo app</h1>
+        <div class="input-section">
+        <input id="itemInput" placeholder="Add Grocery item" />
+        <button id="addBtn">Add</button>
+        
+        </div>
+        <ul id="list"></ul>
+        <button id="removeLastBtn">DeleteAll</button>
+        </div>
+        
+        <script src="script.js"></script>
+    </body>
+</html>
