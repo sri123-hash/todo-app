@@ -1,31 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-    <head>
-        <title>To-Do App</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <div id="modal" class="modal">
+  <head>
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- <div id="modal" class="modal">
   <div class="modal-content">
     <p id="modal-message"></p>
-    <input type="text" id="modal-input" class="hidden" />
+     <input type="text" id="modal-input" class="hidden" /> 
     <div class="modal-buttons">
       <button id="modal-ok">OK</button>
       <button id="modal-cancel">Cancel</button>
     </div>
   </div>
-</div>
-        <div class="container">
-        <h1>Todo app</h1>
-        <div class="input-section">
+</div> -->
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <button id="modal-close">✖</button>
+        <p id="modal-message"></p>
+
+        <div class="modal-buttons">
+          <input id="modal-input" type="text" />
+          <button id="modal-ok">OK</button>
+          <button id="modal-cancel">Cancel</button>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <h1>Todo app</h1>
+      <div class="input-section">
         <input id="itemInput" placeholder="Add Grocery item" />
         <button id="addBtn">Add</button>
-        
-        </div>
-        <ul id="list"></ul>
-        <button id="removeLastBtn">DeleteAll</button>
-        </div>
-        
-        <script src="script.js"></script>
-    </body>
+      </div>
+      <ul id="list"></ul>
+      <button id="removeLastBtn">DeleteAll</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
 </html>
